@@ -248,7 +248,7 @@ function getOrderedPropertyImages(property) {
 
   return [...primaryImages, ...otherImages];
 }
-
+//li
 function AdminLogin() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -260,7 +260,7 @@ function AdminLogin() {
   setError('');
 
   if (
-    email.trim().toLowerCase() === 'rubyshaaz2013@gmail.com' &&
+    email.trim().toLowerCase() === 'rubyshaaz2013' &&
     password === 'Zafar123'
   ) {
     localStorage.setItem('access_token', 'demo-access-token');
