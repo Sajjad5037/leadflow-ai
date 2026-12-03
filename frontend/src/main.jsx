@@ -260,8 +260,8 @@ function AdminLogin() {
   setError('');
 
   if (
-    email.trim().toLowerCase() === 'rubyshaaz2013' &&
-    password === 'Zafar123'
+    email.trim().toLowerCase() === 'admin' &&
+    password === 'app123'
   ) {
     localStorage.setItem('access_token', 'demo-access-token');
     localStorage.setItem('sales_user_name', 'Sajjad');
